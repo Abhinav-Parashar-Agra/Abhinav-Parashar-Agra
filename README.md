@@ -35,9 +35,9 @@ I plan to build a full-stack web app, learn how to secure user accounts and expe
 <!-- STATS:START -->
 | Contributions | Active days | Current streak | Longest streak |
 | ---: | ---: | ---: | ---: |
-| 49 | 13 | 9 days | 9 days |
+| 49 | 13 | 0 days | 9 days |
 
-[GitHub contribution history](https://github.com/Abhinav-Parashar-Agra#js-contribution-activity) · 28 Dec 2025 – 27 Dec 2026
+[GitHub contribution history](https://github.com/Abhinav-Parashar-Agra#js-contribution-activity) · 28 Dec 2025 – 28 Dec 2026
 
 **Recently updated** · [SIH25042](https://github.com/Abhinav-Parashar-Agra/SIH25042) · [Financer](https://github.com/Abhinav-Parashar-Agra/Financer) · [UNO](https://github.com/Abhinav-Parashar-Agra/UNO)
 <!-- STATS:END -->
